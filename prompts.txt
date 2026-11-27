@@ -1,0 +1,3 @@
+What is a token in large language models? Answer in one sentence.
+Explain the difference between input tokens and output tokens and why output costs more.
+Write a 150-word explanation of how API pricing per million tokens works, with an example.
