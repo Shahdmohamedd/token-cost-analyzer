@@ -58,4 +58,4 @@ Latency       : 0.84s
 > `.env` is in `.gitignore`, so your API key is never uploaded.
 
 ## Author
-**Mai Abd El-Mohsen**
+**Shahd Abdelsalam**
